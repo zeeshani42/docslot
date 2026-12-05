@@ -3,6 +3,18 @@
 **Live Application:** https://docslot-vert.vercel.app  
 **Designed & Engineered by:** Zeeshan-ur-Rehman — Principal UX Designer & AI Design Engineer
 
+[![DocSlot Cover](./Cover.jpg)](https://docslot-vert.vercel.app)
+
+### Product Screens
+
+| [![Landing Page](./Landing%20page.png)](https://docslot-vert.vercel.app/product) | [![Patient App](./Patient%20app.png)](https://docslot-vert.vercel.app/patient) |
+| :---: | :---: |
+| **Landing & Booking ↗** | **Patient App ↗** |
+
+| [![Doctor App](./Doctor%20app.png)](https://docslot-vert.vercel.app/doctor) | [![Admin Panel](./Admin%20panel.png)](https://docslot-vert.vercel.app/admin) |
+| :---: | :---: |
+| **Doctor Schedule ↗** | **Admin Panel ↗** |
+
 ---
 
 ## Overview
